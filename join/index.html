@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get booked by text | First Call Text</title>
+  <meta name="description" content="Musicians: opt in to get gig and rehearsal offers from your band leader by text through First Call Text.">
+  <link rel="canonical" href="https://firstcalltext.com/join/">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&display=swap">
+  <link rel="stylesheet" href="/css/site.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "First Call Text",
+      "alternateName": "FirstCallText",
+      "url": "https://firstcalltext.com",
+      "email": "brad@bradclements.com"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://firstcalltext.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Join", "item": "https://firstcalltext.com/join/"}
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/">First Call <span>Text</span></a>
+    <nav class="site-nav" aria-label="Main"><ul><li><a href="/">Home</a></li><li><a href="/about/">About</a></li><li><a href="/faq/">FAQ</a></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero hero--short">
+  <div class="wrap">
+    <h1>Get booked by text.</h1>
+    <p class="lede">Your band leader uses First Call Text to book players for gigs and rehearsals. Sign up here so they can text you offers. No app, no account, no password.</p>
+  </div>
+</section>
+<section class="waitlist">
+  <div class="wrap">
+    <h2>Sign up for booking texts</h2>
+    <p>Prefer to text? Text <strong>JOIN</strong> to your band's First Call Text number instead.</p>
+    <form name="musician-optin" method="POST" action="/join/thanks/" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="musician-optin">
+      <p class="visually-hidden"><label for="bot-field">Leave this field empty</label><input id="bot-field" name="bot-field" tabindex="-1" autocomplete="off"></p>
+      <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="cell">Cell</label><input id="cell" name="cell" type="tel" autocomplete="tel" required></div>
+      <div class="field field--wide"><label for="band">Band or band leader (optional)</label><input id="band" name="band" type="text" autocomplete="organization"></div>
+      <div class="field field--wide consent">
+        <input id="sms-consent" name="sms-consent" type="checkbox" value="yes">
+        <label for="sms-consent">I agree to receive gig and rehearsal booking text messages from First Call Text (First Call Text LLC) on behalf of my band leader at the mobile number provided. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of any purchase. <a href="/privacy/">Privacy Policy</a> | <a href="/sms-terms/">SMS Terms</a></label>
+      </div>
+      <input type="hidden" name="consent-text" value="I agree to receive gig and rehearsal booking text messages from First Call Text (First Call Text LLC) on behalf of my band leader at the mobile number provided. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of any purchase.">
+      <button class="btn" type="submit">Sign me up</button>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="tagline"><strong>First Call Text</strong> — the text-first tool that books your musicians. Gigs and rehearsals, filled by text.</p>
+    <nav aria-label="Footer"><ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/about/">About</a></li>
+      <li><a href="/faq/">FAQ</a></li>
+      <li><a href="/privacy/">Privacy</a></li>
+      <li><a href="/terms/">Terms</a></li>
+      <li><a href="/sms-terms/">SMS Terms</a></li>
+    </ul></nav>
+    <p>© 2026 First Call Text LLC. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
