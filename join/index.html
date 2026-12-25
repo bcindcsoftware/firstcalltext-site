@@ -112,7 +112,7 @@
   notice.textContent = 'Loading your band...';
   fetch(API + '?band=' + encodeURIComponent(band)).then(read).then(function (r) {
     if (!r.ok) { notice.textContent = r.body.error || TRY_AGAIN; return; }
-    notice.textContent = 'Signing up with ' + r.body.bandName + '.';
+    notice.textContent = 'Signing up with ' + r.body.bandName + '. The person who books this band may also text you about their other bands.';
     var select = form.elements.instrument;
     r.body.instruments.forEach(function (name) { select.add(new Option(name, name)); });
     Array.prototype.forEach.call(form.elements, function (el) { el.disabled = false; });
