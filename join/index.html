@@ -60,6 +60,12 @@
     <h2>Sign up for booking texts</h2>
     <p>Prefer to text? Text <strong>JOIN</strong> to your band's First Call Text number instead.</p>
     <p class="notice" id="join-notice" role="status">Ask your band leader for your signup link. It opens this form for your band.</p>
+    <div id="join-next" hidden>
+      <h3>One more step: save our number</h3>
+      <p>Phones often hide texts from numbers they don't know. Save this one so you don't miss a gig or rehearsal.</p>
+      <p><a class="btn" id="save-number">Save our number</a></p>
+      <p id="join-hidden-tip"></p>
+    </div>
     <form id="join-form">
       <div class="field"><label for="first-name">First name</label><input id="first-name" name="firstName" type="text" autocomplete="given-name" maxlength="40" required disabled></div>
       <div class="field"><label for="last-name">Last name</label><input id="last-name" name="lastName" type="text" autocomplete="family-name" maxlength="40" required disabled></div>
@@ -146,8 +152,12 @@
         throw new Error("You didn't check the text box, so you're not signed up for texts. Check it and submit again if you want them.");
       }
       form.hidden = true;
-      notice.textContent = "You're signed up with " + r.body.bandName + '. Watch for a confirmation text. '
-        + "If you ever texted STOP to this band's number, text START to " + r.body.bandNumber.replace(/^\+1(\d{3})(\d{3})(\d{4})$/, '($1) $2-$3') + ' to turn texts back on.';
+      var number = r.body.bandNumber.replace(/^\+1(\d{3})(\d{3})(\d{4})$/, '($1) $2-$3');
+      notice.textContent = "You're signed up with " + r.body.bandName + '. Watch for a confirmation text from ' + number + '.';
+      document.getElementById('save-number').href = API + '/contact?band=' + encodeURIComponent(band);
+      document.getElementById('join-hidden-tip').textContent = 'No text after a minute? On an iPhone, open Messages and look under Unknown Senders. '
+        + 'On an Android, look in Spam and blocked. If you ever texted STOP to this number, text START to it to turn texts back on.';
+      document.getElementById('join-next').hidden = false;
       notice.scrollIntoView({ block: 'center' });
     }).catch(function (err) {
       showError(err instanceof TypeError || err instanceof SyntaxError ? TRY_AGAIN : err.message);
