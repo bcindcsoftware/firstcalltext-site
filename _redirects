@@ -1,0 +1,2 @@
+# Calendar links in "you're booked" texts open the app.
+/c/*  https://firstcalltext-app.vercel.app/c/:splat  302
